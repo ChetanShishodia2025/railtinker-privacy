@@ -1,7 +1,12 @@
 # RailTinker privacy and support website
 
-Static HTML/CSS pages for RailTinker: Train Puzzle by Gravitons23. No game source, keys, tokens or private player data belong here.
+Official privacy and support pages for RailTinker: Train Puzzle by Gravitons23.
 
-Status: LOCAL OWNER-REVIEW DRAFT. Public repository created empty; Pages disabled. Do not push these policy files or enable Pages until owner approves the reviewed content. Planned URL: https://chetanshishodia2025.github.io/railtinker-privacy/ (not live).
+- Privacy policy: https://chetanshishodia2025.github.io/railtinker-privacy/
+- Support: https://chetanshishodia2025.github.io/railtinker-privacy/support.html
+- Contact: support@gravitons23.com
+- Effective date: 12 December 2026.
 
-index.html is privacy policy; support.html is player support; styles.css is shared, local-only styling. No scripts, analytics, remote fonts or trackers are added. Before approved publication: set the effective date, remove owner-review banners/noindex, reconcile actual released ads settings, push only these public files and enable Pages on main/root with HTTPS.
+Owner approved publication on 12 December 2026. Static HTML/CSS only; no developer-added analytics, remote fonts or scripts. GitHub Pages uses main/root with .nojekyll. This repository contains no game source or signing credentials. Game development remains in a separate private repository.
+
+Update policy wording when actual app data practices change. Review advertising configuration before the game's public release; current policy describes its pre-release state.
